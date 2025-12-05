@@ -15,6 +15,7 @@ A lightweight, explainable Intrusion Detection System designed for IoT and tradi
 ![image](https://github.com/user-attachments/assets/ee28672b-e252-454f-b272-0b822edd506c)
 
 
+
 ## 📊 Key Features
 
 | Feature                     | Description                                                                 |
